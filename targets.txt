@@ -1,0 +1,4 @@
+# one target per line; scheme optional
+example.com
+https://testsite.org
+shop.example.net
